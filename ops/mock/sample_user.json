@@ -1,0 +1,104 @@
+{
+  "fid": "555",
+  "description": "Moderately active user with constructive engagement across multiple domains",
+  "casts": [
+    {
+      "fid": "555",
+      "hash": "c1",
+      "text": "ZK idea",
+      "timestamp": 100,
+      "threadHash": "t1"
+    },
+    {
+      "fid": "555", 
+      "hash": "c2",
+      "text": "UX question",
+      "timestamp": 200,
+      "threadHash": "t2"
+    },
+    {
+      "fid": "555",
+      "hash": "c3", 
+      "text": "Security audit needed?",
+      "timestamp": 300,
+      "threadHash": "t3"
+    }
+  ],
+  "replies": [
+    {
+      "fid": "600",
+      "parentHash": "c1",
+      "text": "What if we use PLONK? I tried it and gas dropped 40%.",
+      "timestamp": 101,
+      "threadHash": "t1",
+      "hash": "r1"
+    },
+    {
+      "fid": "601",
+      "parentHash": "c1",
+      "text": "Needs audit for reentrancy. Trail of Bits is excellent.",
+      "timestamp": 102,
+      "threadHash": "t1",
+      "hash": "r2"
+    },
+    {
+      "fid": "602",
+      "parentHash": "c2",
+      "text": "Figma file: https://link. UX flow improved significantly.",
+      "timestamp": 201,
+      "threadHash": "t2",
+      "hash": "r3"
+    },
+    {
+      "fid": "603",
+      "parentHash": "c2",
+      "text": "Based on user testing, have you tried simplifying the wireframe?",
+      "timestamp": 202,
+      "threadHash": "t2",
+      "hash": "r4"
+    },
+    {
+      "fid": "604",
+      "parentHash": "c3",
+      "text": "Tokenomics broken — emissions too high. Let's test a different model.",
+      "timestamp": 301,
+      "threadHash": "t3",
+      "hash": "r5"
+    },
+    {
+      "fid": "605",
+      "parentHash": "c3",
+      "text": "Add mitigation for overflow vulnerabilities. Delegate to security experts.",
+      "timestamp": 302,
+      "threadHash": "t3",
+      "hash": "r6"
+    },
+    {
+      "fid": "606",
+      "parentHash": "c1",
+      "text": "This is wrong. The contract will revert.",
+      "timestamp": 103,
+      "threadHash": "t1",
+      "hash": "r7"
+    }
+  ],
+  "accountAges": {
+    "555": 365,
+    "600": 180,
+    "601": 270,
+    "602": 90,
+    "603": 135,
+    "604": 45,
+    "605": 225,
+    "606": 30
+  },
+  "replierScores": {
+    "600": 75,
+    "601": 85,
+    "602": 65,
+    "603": 70,
+    "604": 80,
+    "605": 90,
+    "606": 55
+  }
+}

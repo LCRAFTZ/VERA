@@ -1,0 +1,31 @@
+{
+  "vera-core": {
+    "uid": "0x8f4c1d3e5a9b2c7d4e6f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f",
+    "fields": [
+      { "name": "fid", "type": "string" },
+      { "name": "signal", "type": "uint32" },
+      { "name": "gravity", "type": "uint32" },
+      { "name": "radius", "type": "uint8" },
+      { "name": "veraScore", "type": "uint32" },
+      { "name": "language", "type": "string" },
+      { "name": "timestamp", "type": "uint64" }
+    ]
+  },
+  "vera-badge": {
+    "uid": "0x7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0",
+    "fields": [
+      { "name": "veraScore", "type": "uint32" },
+      { "name": "url", "type": "string" },
+      { "name": "language", "type": "string" }
+    ]
+  },
+  "catalyst-gate": {
+    "uid": "0x6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2",
+    "fields": [
+      { "name": "minSignal", "type": "uint32" },
+      { "name": "minGravity", "type": "uint32" },
+      { "name": "grantedAt", "type": "uint64" },
+      { "name": "language", "type": "string" }
+    ]
+  }
+}
