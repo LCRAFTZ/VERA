@@ -227,6 +227,24 @@ npm run issue-attestation -- 3 0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb
 4. Submits to Base Sepolia blockchain
 5. Returns attestation UID and transaction hash
 
+### 🖼️ Demo Preview
+
+Experience the VERA Frame interface:
+
+![VERA Frame Preview](public/preview.png)
+
+**Try it yourself:**
+```bash
+npm run dev
+# Open http://localhost:3000/frame-preview
+```
+
+The Frame demo showcases how VERA reputation scores appear in Farcaster, featuring:
+- Real-time score display with visual hierarchy
+- Breakdown of Signal, Gravity, and Radius metrics
+- Base-aligned professional design
+- Interactive preview interface
+
 ---
 
 ## VERA Metrics Explained
